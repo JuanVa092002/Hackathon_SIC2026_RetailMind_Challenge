@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.streamlit/secrets.toml
+.env
+.venv/
+venv/
+*.local
+.DS_Store
+*.log
+*.err
